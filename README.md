@@ -54,10 +54,8 @@ This project intentionally stacks concepts from the ES6+ / Async learning cluste
 
 ## Known Trade-offs
 
-- No media queries have been added yet — mobile responsiveness is a planned follow-up.
 - This is a static frontend demo only. There is no real authentication, server, or database — all "login" checks run against a hardcoded array in `data.js`.
 
 ---
 
 Built by Zephyrr (@CodeWithZephyrr) — part of a self-directed fullstack learning roadmap.
-#100DaysOfCode #BuildInPublic
