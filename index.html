@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vyntrax Result Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="grid" class="grid">
+        <section class="one">
+          <div class="logo">
+            <img src="IMAGE/logo.png" alt="school_logo" />
+            <p>VyntraX University Result Portal</p>
+          </div>
+          <div class="hero">
+            <h1>CHECK YOUR SEMESTER RESULT</h1>
+            <p>
+              Enter your matric number to view your result once it's released by
+              the exams office.
+            </p>
+          </div>
+          <div class="footer">
+            <div class="card">
+              <h3>2025/26</h3>
+              <p>SESSION</p>
+            </div>
+
+            <div class="card">
+              <h3>2nd</h3>
+              <p>SEMESTER</p>
+            </div>
+
+            <div class="card">
+              <h3>Rain</h3>
+              <p>BATCH</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="two">
+          <div class="logo2">
+            <img src="IMAGE/logo.png" alt="school_logo" />
+            <p>VyntraX University Result Portal</p>
+          </div>
+
+          <div class="intro">
+            <h3>WELCOME BACK</h3>
+            <p id="errorMsg" class="error-text"></p>
+          </div>
+
+          <div class="form_section">
+            <div class="form">
+              <label for="matric">Matric number</label>
+              <input
+                type="text"
+                id="matric"
+                placeholder="VYN/20/CSC/0001"
+                required
+              />
+            </div>
+
+            <div class="form">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                placeholder="3X2fd62975s"
+                required
+              />
+            </div>
+
+            <div class="form">
+              <label for="department">Department</label>
+              <select name="" id="department">
+                <option value="#">--Select your Department ---</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Cyber Security">Cyber Security</option>
+                <option value="Software Engineering">
+                  Software Engineering
+                </option>
+                <option value="Information and Communication Technology">
+                  Information and Communication Technology
+                </option>
+                <option value="Mechanical Engineering">
+                  Mechanical Engineering
+                </option>
+                <option value="Robotic and Aeronautic Engineering">
+                  Robotic and Aeronautic Engineering
+                </option>
+              </select>
+
+              <button class="btn" id="checkBtn" type="submit">
+                Check result
+              </button>
+            </div>
+          </div>
+
+          <div class="footer2">
+            <p class="trouble">
+              Trouble finding your result? <a href="#">Contact exams office</a>
+            </p>
+            <div class="spacer"></div>
+            <footer>Powered by Vyntrax Industry</footer>
+          </div>
+
+          <div class="demo_note">
+            <p class="demo_title">Demo login — try these:</p>
+            <p>VYN/26/CSC/001 · pass001 · Computer Science</p>
+            <p>VYN/26/CYB/002 · pass002 · Cyber Security</p>
+            <p>VYN/26/SWE/003 · pass003 · Software Engineering</p>
+          </div>
+        </section>
+      </section>
+
+      <section class="main" id="result_section">
+        <button class="logout" id="logout">← Logout</button>
+        <div class="result_card">
+          <div class="student_head">
+            <div class="student_info">
+              <p class="result_title">RESULT SLIP</p>
+
+              <h2 id="studentName"></h2>
+
+              <p class="student_details">
+                <span id="studentMatric"></span> -
+                <span id="studentDepartment"></span> -
+                <span id="studentLevel"></span>
+              </p>
+            </div>
+
+            <div class="cgpa_box">
+              <h2 id="cgpaValue"></h2>
+              <span>CGPA</span>
+            </div>
+          </div>
+
+          <div class="course_section">
+            <h4>COURSE BREAKDOWN — 2ND SEMESTER</h4>
+
+            <div class="table_header">
+              <div class="code">CODE</div>
+              <div class="course">COURSE TITLE</div>
+              <div class="unit">UNITS</div>
+              <div class="score">SCORE</div>
+              <div class="grade">GRADE</div>
+            </div>
+
+            <div class="table_body" id="tableBody"></div>
+          </div>
+
+          <div class="summary">
+            <div class="summary_box">
+              <p>Units Registered</p>
+              <h3 id="unitsRegistered"></h3>
+            </div>
+
+            <div class="summary_box">
+              <p>Units Passed</p>
+              <h3 id="unitsPassed"></h3>
+            </div>
+
+            <div class="summary_box">
+              <p>Standing</p>
+              <h3 id="standing"></h3>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="main.js" type="module"></script>
+  </body>
+</html>
